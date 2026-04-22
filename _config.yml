@@ -1,0 +1,10 @@
+theme: minima
+title: Data Science Portfolio
+author: Maria 
+description: A portfolio showcasing my data science projects, including machine learning,
+  data analysis, and visualization work.
+
+=email: maria218.siddiqui@gmail.com
+github_username: maria218.siddiqui
+
+show_excerpts: true
